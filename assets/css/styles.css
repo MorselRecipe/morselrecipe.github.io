@@ -159,9 +159,9 @@
   --drop-md: drop-shadow(0 18px 30px rgba(74, 63, 54, 0.20));
 
   /* ---- Type ---- */
-  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-display: 'Rethink Sans', system-ui, sans-serif;
   --font-sans: 'Inter', system-ui, sans-serif;
-  --font-numeric: 'Space Grotesk', 'Inter', monospace;
+  --font-numeric: 'Rethink Sans', 'Inter', system-ui, sans-serif;
 
   --maxw: 1120px;
 }
@@ -284,7 +284,7 @@ h1, h2, h3, h4 {
   margin: 0;
   font-weight: 800;
 }
-/* Display and h1 are Bricolage ExtraBold; everything below is Bold (app Type). */
+/* Display and h1 are Rethink Sans ExtraBold; everything below is Bold (app Type). */
 h3, h4 { font-weight: 700; letter-spacing: -0.015em; }
 
 .wrap {
